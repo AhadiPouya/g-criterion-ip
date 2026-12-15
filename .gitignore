@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.lic
+.ipynb_checkpoints/
+.DS_Store
+sections_6_4_to_6_5/results/e11_test/

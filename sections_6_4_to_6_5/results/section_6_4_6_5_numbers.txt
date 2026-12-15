@@ -1,0 +1,52 @@
+== 6.4  (135 configurations)
+certified configurations: maximin 60, minimax 42, both 24
+rho(q,G) mean -0.704 SE 0.014 negative 99.26% (n=135)
+rho(R,G) mean +0.714 SE 0.017 positive 100.00% (n=111)
+partial rho(q,G|R) mean -0.471 (n=111)
+G-best q-rank median 1; argmax-q tie set mean 4.00, ties in 82.22%
+maximin rule picks G-best 20.00%; minimax rule 25.69%
+regret maximin rule: median 3.97% mean 12.14% max 202.44%
+regret minimax rule: median 3.35% mean 12.48% max 218.46%
+pairs with equal (q,R) differing in G: 1534, median 2.20%, max 189.62%
+weakly dominating pairs losing on G: 9.62% (n=4242); certified subset 4.08% (n=759)
+direct beats best geometric: 128/135
+H median 5.83% mean 10.98% IQR [1.78%, 16.21%] max 58.95%
+  median H by n: 10: 3.31%, 20: 5.83%, 40: 9.77%
+  median H by theta: 0.1: 14.78%, 0.3: 5.68%, 0.6: 1.46%
+H on both-certified subset: median 3.88% (n=24), positive in 18
+construction wins {'greedy': 97, 'minimax': 30, 'maximin': 8}; on certified subset {'greedy': 13, 'minimax': 8, 'maximin': 3}
+maximin worst of three 83.70%; maximin beats mean random 74.81%
+restart-to-restart spread median 6.07%
+cells with a capped exchange start: 14
+certified subset: mean rho(q,G) -0.790 (n=24)
+
+== 6.5  (153 configurations)
+exchange capped in 29 (e11 14, e16 15)
+s0>0.95: 28; largest H0 there 2.56% at (6, 3, 10, 0.6) G0=0.955 -> 0.930
+eps=0.05: certified 5
+   (12, 3, 10, 0.6) |X|=5.31e+05 bound 3.97% H0 0.02%
+   (10, 5, 20, 0.6) |X|=9.77e+06 bound 4.09% H0 0.02%
+   (14, 3, 20, 0.6) |X|=4.78e+06 bound 3.38% H0 0.01%
+   (14, 3, 40, 0.6) |X|=4.78e+06 bound 4.94% H0 0.02%
+   (13, 3, 20, 0.6) |X|=1.59e+06 bound 4.82% H0 0.04%
+   old-rule stops not certified: 23; of those H0>5%: 0
+eps=0.1: certified 12
+eps=0.2: certified 22
+eps=0.5: certified 79
+H0 above its bound: 0; designs with G < L_n: 0
+bound median 48.69%, H0 median 5.94%, rho(bound,H0) 0.81
+bins:
+   [0,0.5) n=65 median H0 17.57% max 60.47%
+   [0.5,0.8) n=31 median H0 6.34% max 26.77%
+   [0.8,0.95) n=29 median H0 2.76% max 15.03%
+   [0.95,1.01) n=28 median H0 0.40% max 2.56%
+rho(s0,H0) -0.77; theta -0.55; log|X| -0.54; n 0.15
+partial s0|theta -0.65; theta|s0 0.07
+within theta: 0.1: -0.64, 0.3: -0.70, 0.6: -0.74
+>1e6 & theta>=0.3: n=12 min s0 0.920 max H0 1.91%
+>1e6 & theta=0.1: n=6 G range 0.45-0.63 median H0 7.34% max 12.36%
+
+== noise crossing (e15)
+sigma2=1e-4: n=54 rho -0.839  median H0 s0<0.5 14.75%  s0>0.95 0.48%
+sigma2=0.001: n=54 rho -0.833  median H0 s0<0.5 17.40%  s0>0.95 0.52%
+sigma2=0.1: n=54 rho -0.845  median H0 s0<0.5 13.98%  s0>0.95 0.49%

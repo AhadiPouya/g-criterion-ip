@@ -1,0 +1,2 @@
+216 designs to rescore, 24 workers
+{'n_checked': 216, 'max_rel_diff': 5.272524181320636e-11, 'n_above_1e-6': 0, 'time_s': 34.064900636672974}

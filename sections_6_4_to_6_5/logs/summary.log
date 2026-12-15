@@ -1,0 +1,11 @@
+135 cells, 45 design sets -> results/e11_v3_proxy.json
+direct beats best geometric: 128/135
+headroom H: median 5.83%  mean 10.98%  IQR [1.78, 16.21]  max 59.0%
+H0 (from greedy start): median 7.13%
+  median H by n: 10: 3.31%, 20: 5.83%, 40: 9.77%
+  median H by theta: 0.1: 14.78%, 0.3: 5.68%, 0.6: 1.46%
+best construction: {'greedy': 97, 'minimax': 30, 'maximin': 8}
+within-cell rho(q,G): mean -0.704 (n=135, negative 99.3%)
+within-cell rho(R,G): mean +0.714 (n=111, positive 100.0%)
+certified design sets (x3 thetas = configurations): maximin 20, minimax 14, both 8  -> 60, 42, 24 of 135
+cells where some exchange start hit its time cap: 14
